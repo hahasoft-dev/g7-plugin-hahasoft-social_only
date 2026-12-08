@@ -36,3 +36,18 @@
 ## 라이선스
 
 MIT
+
+
+## 패키지 서명
+
+릴리스 zip은 하하소프트 키로 서명되어 있습니다(zip 옆 .sig.json). 아래 공개키를 사이트에 등록하면 설치와 업데이트 때 「서명 확인됨」으로 표시됩니다.
+
+공개키: `XvcCPahGjjNs9FIf+kttDGwWioFAw3Dm8TkS2uQ1JMA=`
+
+key_id: `hahasoft:7593d0c87a9a15a8`
+
+등록 방법: 관리자 환경설정 > 보안 「확장 신뢰 키」에 위 공개키를 넣고 vendor는 hahasoft, 또는 서버에서
+
+```
+php artisan extension:trust-key add XvcCPahGjjNs9FIf+kttDGwWioFAw3Dm8TkS2uQ1JMA= --label=hahasoft --vendor=hahasoft
+```
