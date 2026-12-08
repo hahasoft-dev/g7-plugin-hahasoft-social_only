@@ -1,0 +1,31 @@
+{
+    "identifier": "hahasoft-social_only",
+    "vendor": "hahasoft",
+    "name": {
+        "ko": "소셜 전용 가입",
+        "en": "Social-only Signup"
+    },
+    "version": "1.1.0",
+    "license": "MIT",
+    "description": {
+        "ko": "이메일과 비밀번호로 하는 일반 회원가입 API(/api/auth/register)를 닫습니다. 소셜 로그인(네이버, 구글) 가입은 그대로 열어 둡니다.",
+        "en": "Closes the public email/password signup API (/api/auth/register) while keeping social login signup open."
+    },
+    "author": "HahaSoft",
+    "g7_version": ">=7.2.1",
+    "dependencies": {
+        "modules": {},
+        "plugins": {
+            "sirsoft-social_login": ">=1.0.0"
+        }
+    },
+    "github_url": "https://github.com/hahasoft-dev/g7-plugin-hahasoft-social_only",
+    "github_changelog_url": "https://github.com/hahasoft-dev/g7-plugin-hahasoft-social_only/blob/main/CHANGELOG.md",
+    "assets": {
+        "css": {
+            "entry": "resources/css/main.css",
+            "output": "dist/css/plugin.css",
+            "namespace": "socialonly"
+        }
+    }
+}

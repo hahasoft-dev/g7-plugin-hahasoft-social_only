@@ -1,0 +1,12 @@
+{
+    "_meta": {
+        "version": "1.1.0",
+        "description": "소셜 전용 가입 플러그인 환경설정"
+    },
+    "defaults": {
+        "block_email_signup": true
+    },
+    "frontend_schema": {
+        "block_email_signup": { "expose": false }
+    }
+}

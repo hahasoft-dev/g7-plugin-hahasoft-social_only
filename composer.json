@@ -1,0 +1,17 @@
+{
+    "name": "plugins/hahasoft-social_only",
+    "description": "Closes public email signup while keeping social signup open",
+    "type": "library",
+    "version": "1.1.0",
+    "autoload": {
+        "psr-4": {
+            "Plugins\\Hahasoft\\SocialOnly\\": [
+                "src/",
+                "./"
+            ]
+        }
+    },
+    "require": {
+        "php": "^8.2"
+    }
+}

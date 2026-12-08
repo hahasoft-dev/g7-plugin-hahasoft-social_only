@@ -1,0 +1,20 @@
+{
+    "editor": {
+        "data_source": {
+            "settings": "Settings"
+        }
+    },
+    "name": "Social-only Signup",
+    "description": "Closes the public email/password signup API and accepts social login signup only.",
+    "settings": {
+        "title": "Social-only Signup Settings",
+        "description": "When on, the public email signup API (POST /api/auth/register) is closed. Social login signup (Naver, Google, ...) stays open. Keep the core setting 'Accept self registration' enabled so social signup works.",
+        "fields": {
+            "block_email_signup": {
+                "label": "Block email signup",
+                "hint": "Turn off to reopen email signup while keeping the plugin active."
+            }
+        }
+    },
+    "plugin_read_only": "You do not have permission to change these settings; shown read-only."
+}
